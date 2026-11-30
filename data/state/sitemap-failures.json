@@ -1,14 +1,44 @@
 {
   "matexpo.fr": {
     "failure_code": 404,
-    "consecutive_days": 5,
+    "consecutive_days": 6,
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-29"
+    "last_seen": "2026-11-30"
   },
   "investissementlocatif.biz": {
     "failure_code": 404,
-    "consecutive_days": 5,
+    "consecutive_days": 6,
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-29"
+    "last_seen": "2026-11-30"
+  },
+  "dorisdecoration.fr": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30"
+  },
+  "fimmnet.com": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30"
+  },
+  "alterbati.fr": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30"
+  },
+  "mlb-immobilier.com": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30"
+  },
+  "enkirama.fr": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30"
   }
 }
