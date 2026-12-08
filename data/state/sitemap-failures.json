@@ -1,8 +1,14 @@
 {
-  "matexpo.fr": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-02",
-    "last_seen": "2026-12-07"
+  "seloger.com": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08"
+  },
+  "logic-immo.com": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08"
   }
 }
