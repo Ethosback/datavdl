@@ -1,14 +1,14 @@
 {
   "seloger.com": {
     "failure_code": 403,
-    "consecutive_days": 1,
+    "consecutive_days": 2,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   },
   "logic-immo.com": {
     "failure_code": 403,
-    "consecutive_days": 1,
+    "consecutive_days": 2,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08"
+    "last_seen": "2026-12-09"
   }
 }
