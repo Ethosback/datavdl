@@ -1,32 +1,98 @@
 {
   "seloger.com": {
     "failure_code": 403,
-    "consecutive_days": 2,
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-13"
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   },
   "logic-immo.com": {
     "failure_code": 403,
-    "consecutive_days": 2,
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-13"
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   },
   "agence-immobiliere.guide": {
     "failure_code": 404,
-    "consecutive_days": 2,
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-13"
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   },
   "achatimmobilier.top": {
     "failure_code": 404,
-    "consecutive_days": 2,
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-13"
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   },
   "creditimmobilier.express": {
     "failure_code": 404,
-    "consecutive_days": 2,
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-13"
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "dorisdecoration.fr": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "alterbati.fr": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "cabinet-des-cordeliers.fr": {
+    "failure_code": 404,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "enkirama.fr": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "saintouen-lesdocks.com": {
+    "failure_code": 403,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "cotenordimmo.com": {
+    "failure_code": 404,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "ab-immobilier-52.fr": {
+    "failure_code": 404,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "appartementneuf.top": {
+    "failure_code": 404,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "annonceimmobiliere.top": {
+    "failure_code": 404,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "bjmenuiserie.com": {
+    "failure_code": 404,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
+  },
+  "courtageimmobilier.top": {
+    "failure_code": 404,
+    "consecutive_days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15"
   }
 }
