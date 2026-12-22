@@ -1,308 +1,56 @@
 {
-  "seloger.com": {
-    "failure_code": 403,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "logic-immo.com": {
-    "failure_code": 403,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "agence-immobiliere.guide": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "achatimmobilier.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "creditimmobilier.express": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "cabinet-des-cordeliers.fr": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "cotenordimmo.com": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "ab-immobilier-52.fr": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "appartementneuf.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "annonceimmobiliere.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "bjmenuiserie.com": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "courtageimmobilier.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "immobilierneuf.guide": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "estimation-immobiliere.guide": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "sciluxcredit.com": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "provenciel.fr": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "pretimmobilier.express": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "pret-immobilier.express": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "maisons.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "investonproperty.com": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "prix-au-m2.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "immobilieretcie.com": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "maisonavendre.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "estimation.express": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "immobilier-le-luc.com": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "ma-prime-renov.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "priximmobilier.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "volet-roulant.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "fenetre-pvc.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "dormemenuiserie.fr": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "viager.guide": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "estimationimmobiliere.guide": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "estimation-maison.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "volets.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "locationappartement.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "menuiserie-pvc.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "estimerunbien.com": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "emprunter.immo": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "volet-aluminium.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "voletpvc.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "appartement-a-renover.fr": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
-  "creditimmobilier.top": {
-    "failure_code": 404,
-    "consecutive_days": 6,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-21"
-  },
   "thalia-patrimoine.com": {
     "failure_code": 404,
-    "consecutive_days": 5,
+    "consecutive_days": 6,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-22"
   },
   "diagnostic-performance-energie.fr": {
     "failure_code": 404,
-    "consecutive_days": 5,
+    "consecutive_days": 6,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-22"
   },
   "agence-immobiliere.top": {
     "failure_code": 404,
-    "consecutive_days": 5,
+    "consecutive_days": 6,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-22"
   },
   "commission-4-immobilier.com": {
     "failure_code": 404,
-    "consecutive_days": 5,
+    "consecutive_days": 6,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-22"
   },
   "aebfrance.com": {
     "failure_code": 404,
-    "consecutive_days": 3,
+    "consecutive_days": 4,
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-22"
   },
   "abitalis.com": {
     "failure_code": 404,
-    "consecutive_days": 3,
+    "consecutive_days": 4,
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-22"
   },
   "assurancespret.com": {
     "failure_code": 403,
-    "consecutive_days": 2,
+    "consecutive_days": 3,
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-22"
   },
   "b2h-assurances.fr": {
     "failure_code": 403,
-    "consecutive_days": 2,
+    "consecutive_days": 3,
     "first_seen": "2026-12-20",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-22"
   },
-  "cbl-ly.com": {
-    "failure_code": 403,
+  "estimation-immobiliere.top": {
+    "failure_code": 404,
     "consecutive_days": 1,
-    "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21"
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22"
   }
 }
