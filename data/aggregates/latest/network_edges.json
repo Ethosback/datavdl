@@ -2,18 +2,18 @@
   {
     "source_domain": "gvu-immo.com",
     "target_domain": "mli.immo",
-    "links_count": 4188,
-    "articles_count": 4188,
+    "links_count": 4190,
+    "articles_count": 4190,
     "first_seen": "2026-05-23",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "gignac-notaires.fr",
     "target_domain": "patrim-info.fr",
-    "links_count": 1392,
-    "articles_count": 89,
+    "links_count": 1412,
+    "articles_count": 90,
     "first_seen": "2026-07-15",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "pezenas-immobilier.fr",
@@ -34,10 +34,10 @@
   {
     "source_domain": "monimmeuble.com",
     "target_domain": "legifrance.gouv.fr",
-    "links_count": 312,
-    "articles_count": 130,
+    "links_count": 325,
+    "articles_count": 132,
     "first_seen": "2026-05-27",
-    "last_seen": "2026-12-23"
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "actual-immo.fr",
@@ -74,10 +74,10 @@
   {
     "source_domain": "france-initiative.fr",
     "target_domain": "service-public.gouv.fr",
-    "links_count": 203,
-    "articles_count": 59,
+    "links_count": 205,
+    "articles_count": 60,
     "first_seen": "2026-06-18",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "atlasimmobilier.com",
@@ -106,10 +106,10 @@
   {
     "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "reddit.com",
-    "links_count": 157,
-    "articles_count": 153,
+    "links_count": 158,
+    "articles_count": 154,
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "ad-immo.fr",
@@ -122,10 +122,10 @@
   {
     "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "wikipedia.org",
-    "links_count": 139,
-    "articles_count": 135,
+    "links_count": 141,
+    "articles_count": 137,
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "marton.fr",
@@ -242,10 +242,10 @@
   {
     "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "eu.com",
-    "links_count": 83,
-    "articles_count": 83,
+    "links_count": 85,
+    "articles_count": 85,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "assurance-loyer-impaye-guide.com",
@@ -392,6 +392,14 @@
     "last_seen": "2026-11-12"
   },
   {
+    "source_domain": "france-initiative.fr",
+    "target_domain": "travail.gouv.fr",
+    "links_count": 54,
+    "articles_count": 16,
+    "first_seen": "2026-10-13",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "hack-academy.fr",
     "target_domain": "service-public.gouv.fr",
     "links_count": 54,
@@ -416,20 +424,20 @@
     "last_seen": "2026-11-05"
   },
   {
-    "source_domain": "france-initiative.fr",
-    "target_domain": "travail.gouv.fr",
-    "links_count": 51,
-    "articles_count": 15,
-    "first_seen": "2026-10-13",
-    "last_seen": "2026-12-24"
-  },
-  {
     "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "bbc.co.uk",
-    "links_count": 50,
-    "articles_count": 49,
+    "links_count": 52,
+    "articles_count": 51,
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "asm-immobilier.fr",
+    "target_domain": "service-public.fr",
+    "links_count": 50,
+    "articles_count": 50,
+    "first_seen": "2026-06-01",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "espritsudest.com",
@@ -438,14 +446,6 @@
     "articles_count": 33,
     "first_seen": "2026-05-29",
     "last_seen": "2026-11-10"
-  },
-  {
-    "source_domain": "asm-immobilier.fr",
-    "target_domain": "service-public.fr",
-    "links_count": 49,
-    "articles_count": 49,
-    "first_seen": "2026-06-01",
-    "last_seen": "2026-12-25"
   },
   {
     "source_domain": "les-hameaux-du-bois.fr",
@@ -528,20 +528,20 @@
     "last_seen": "2026-12-22"
   },
   {
+    "source_domain": "legal-immobilier.fr",
+    "target_domain": "legifrance.gouv.fr",
+    "links_count": 40,
+    "articles_count": 23,
+    "first_seen": "2026-11-19",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "credit-immo-conseil.com",
     "target_domain": "economie.gouv.fr",
     "links_count": 39,
     "articles_count": 31,
     "first_seen": "2026-05-28",
     "last_seen": "2026-07-23"
-  },
-  {
-    "source_domain": "legal-immobilier.fr",
-    "target_domain": "legifrance.gouv.fr",
-    "links_count": 39,
-    "articles_count": 22,
-    "first_seen": "2026-11-19",
-    "last_seen": "2026-12-26"
   },
   {
     "source_domain": "rachat-credit-guide.com",
@@ -552,12 +552,28 @@
     "last_seen": "2026-08-24"
   },
   {
+    "source_domain": "atlasimmobilier.com",
+    "target_domain": "finances.gov.ma",
+    "links_count": 38,
+    "articles_count": 9,
+    "first_seen": "2026-08-18",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "france-initiative.fr",
     "target_domain": "legifrance.gouv.fr",
     "links_count": 38,
     "articles_count": 14,
     "first_seen": "2026-10-13",
     "last_seen": "2026-12-13"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "cbc.ca",
+    "links_count": 38,
+    "articles_count": 38,
+    "first_seen": "2026-10-30",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "modulhome.fr",
@@ -568,20 +584,20 @@
     "last_seen": "2026-09-17"
   },
   {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "cbc.ca",
-    "links_count": 37,
-    "articles_count": 37,
-    "first_seen": "2026-10-30",
-    "last_seen": "2026-12-25"
-  },
-  {
     "source_domain": "actual-immo.fr",
     "target_domain": "louveinvest.com",
     "links_count": 36,
     "articles_count": 5,
     "first_seen": "2026-05-27",
     "last_seen": "2026-09-23"
+  },
+  {
+    "source_domain": "atlasimmobilier.com",
+    "target_domain": "ancfcc.gov.ma",
+    "links_count": 36,
+    "articles_count": 8,
+    "first_seen": "2026-08-18",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "isolation-thermique.org",
@@ -832,14 +848,6 @@
     "last_seen": "2026-08-01"
   },
   {
-    "source_domain": "atlasimmobilier.com",
-    "target_domain": "ancfcc.gov.ma",
-    "links_count": 28,
-    "articles_count": 6,
-    "first_seen": "2026-08-18",
-    "last_seen": "2026-12-26"
-  },
-  {
     "source_domain": "lvdp.fr",
     "target_domain": "legifrance.gouv.fr",
     "links_count": 28,
@@ -914,10 +922,18 @@
   {
     "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "thestar.com",
-    "links_count": 26,
-    "articles_count": 26,
+    "links_count": 27,
+    "articles_count": 27,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "legal-immobilier.fr",
+    "target_domain": "service-public.gouv.fr",
+    "links_count": 26,
+    "articles_count": 18,
+    "first_seen": "2026-11-23",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "amv-immo.fr",
@@ -984,6 +1000,14 @@
     "last_seen": "2026-12-20"
   },
   {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "as.com",
+    "links_count": 25,
+    "articles_count": 24,
+    "first_seen": "2026-11-03",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "hack-academy.fr",
     "target_domain": "interieur.gouv.fr",
     "links_count": 25,
@@ -998,14 +1022,6 @@
     "articles_count": 13,
     "first_seen": "2026-11-18",
     "last_seen": "2026-12-25"
-  },
-  {
-    "source_domain": "legal-immobilier.fr",
-    "target_domain": "service-public.gouv.fr",
-    "links_count": 25,
-    "articles_count": 17,
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-12-26"
   },
   {
     "source_domain": "ad-immo.fr",
@@ -1024,12 +1040,12 @@
     "last_seen": "2026-12-23"
   },
   {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "as.com",
-    "links_count": 24,
-    "articles_count": 23,
-    "first_seen": "2026-11-03",
-    "last_seen": "2026-12-23"
+    "source_domain": "monimmeuble.com",
+    "target_domain": "assemblee-nationale.fr",
+    "links_count": 23,
+    "articles_count": 21,
+    "first_seen": "2026-05-27",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "credit-immo-conseil.com",
@@ -1088,14 +1104,6 @@
     "last_seen": "2026-12-04"
   },
   {
-    "source_domain": "monimmeuble.com",
-    "target_domain": "assemblee-nationale.fr",
-    "links_count": 22,
-    "articles_count": 20,
-    "first_seen": "2026-05-27",
-    "last_seen": "2026-12-15"
-  },
-  {
     "source_domain": "ad-immo.fr",
     "target_domain": "ecologie.gouv.fr",
     "links_count": 22,
@@ -1144,6 +1152,14 @@
     "last_seen": "2026-08-03"
   },
   {
+    "source_domain": "blogue-immobilier.com",
+    "target_domain": "wikipedia.org",
+    "links_count": 21,
+    "articles_count": 17,
+    "first_seen": "2026-06-13",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "asm-immobilier.fr",
     "target_domain": "ville-courbevoie.fr",
     "links_count": 21,
@@ -1158,6 +1174,14 @@
     "articles_count": 21,
     "first_seen": "2026-09-04",
     "last_seen": "2026-12-04"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "coinmarketcap.com",
+    "links_count": 21,
+    "articles_count": 21,
+    "first_seen": "2026-11-08",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "co-proprietaire.fr",
@@ -1184,14 +1208,6 @@
     "last_seen": "2026-12-23"
   },
   {
-    "source_domain": "atlasimmobilier.com",
-    "target_domain": "finances.gov.ma",
-    "links_count": 20,
-    "articles_count": 5,
-    "first_seen": "2026-08-18",
-    "last_seen": "2026-12-26"
-  },
-  {
     "source_domain": "pavillonsgalaxie.fr",
     "target_domain": "wikipedia.org",
     "links_count": 20,
@@ -1216,14 +1232,6 @@
     "last_seen": "2026-11-02"
   },
   {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "coinmarketcap.com",
-    "links_count": 20,
-    "articles_count": 20,
-    "first_seen": "2026-11-08",
-    "last_seen": "2026-12-25"
-  },
-  {
     "source_domain": "agence-immosoult-paris.fr",
     "target_domain": "cookiedatabase.org",
     "links_count": 19,
@@ -1246,14 +1254,6 @@
     "articles_count": 14,
     "first_seen": "2026-07-16",
     "last_seen": "2026-12-21"
-  },
-  {
-    "source_domain": "blogue-immobilier.com",
-    "target_domain": "wikipedia.org",
-    "links_count": 18,
-    "articles_count": 16,
-    "first_seen": "2026-06-13",
-    "last_seen": "2026-12-18"
   },
   {
     "source_domain": "businessimmo360.fr",
@@ -1286,6 +1286,14 @@
     "articles_count": 1,
     "first_seen": "2026-08-13",
     "last_seen": "2026-08-13"
+  },
+  {
+    "source_domain": "ambitionlogement.org",
+    "target_domain": "service-public.gouv.fr",
+    "links_count": 18,
+    "articles_count": 13,
+    "first_seen": "2026-10-24",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "habitatboiscreation.fr",
@@ -1424,6 +1432,14 @@
     "last_seen": "2026-12-25"
   },
   {
+    "source_domain": "atlasimmobilier.com",
+    "target_domain": "sgg.gov.ma",
+    "links_count": 17,
+    "articles_count": 9,
+    "first_seen": "2026-08-27",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "co-proprietaire.fr",
     "target_domain": "indeed.com",
     "links_count": 17,
@@ -1496,6 +1512,14 @@
     "last_seen": "2026-12-02"
   },
   {
+    "source_domain": "atlasimmobilier.com",
+    "target_domain": "oc.gov.ma",
+    "links_count": 16,
+    "articles_count": 6,
+    "first_seen": "2026-08-18",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "immoflex.fr",
     "target_domain": "service-public.fr",
     "links_count": 16,
@@ -1510,6 +1534,14 @@
     "articles_count": 16,
     "first_seen": "2026-11-02",
     "last_seen": "2026-12-19"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "jeuxvideo.com",
+    "links_count": 16,
+    "articles_count": 16,
+    "first_seen": "2026-11-04",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "destindenfer.com",
@@ -1542,6 +1574,22 @@
     "articles_count": 2,
     "first_seen": "2026-12-25",
     "last_seen": "2026-12-27"
+  },
+  {
+    "source_domain": "parcsdecatalunya.net",
+    "target_domain": "stripe.com",
+    "links_count": 16,
+    "articles_count": 2,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "miui-france.org",
+    "target_domain": "stripe.com",
+    "links_count": 16,
+    "articles_count": 2,
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "immo-queven.fr",
@@ -1640,14 +1688,6 @@
     "last_seen": "2026-12-21"
   },
   {
-    "source_domain": "ambitionlogement.org",
-    "target_domain": "service-public.gouv.fr",
-    "links_count": 15,
-    "articles_count": 11,
-    "first_seen": "2026-10-24",
-    "last_seen": "2026-12-24"
-  },
-  {
     "source_domain": "money-magazine.fr",
     "target_domain": "europa.eu",
     "links_count": 15,
@@ -1664,12 +1704,12 @@
     "last_seen": "2026-12-25"
   },
   {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "jeuxvideo.com",
+    "source_domain": "immobilier-capsud.com",
+    "target_domain": "service-public.gouv.fr",
     "links_count": 15,
-    "articles_count": 15,
-    "first_seen": "2026-11-04",
-    "last_seen": "2026-12-23"
+    "articles_count": 11,
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "monimmoneuf.fr",
@@ -1848,14 +1888,6 @@
     "last_seen": "2026-09-01"
   },
   {
-    "source_domain": "atlasimmobilier.com",
-    "target_domain": "sgg.gov.ma",
-    "links_count": 13,
-    "articles_count": 7,
-    "first_seen": "2026-08-27",
-    "last_seen": "2026-12-26"
-  },
-  {
     "source_domain": "co-proprietaire.fr",
     "target_domain": "bienici.com",
     "links_count": 13,
@@ -1878,14 +1910,6 @@
     "articles_count": 13,
     "first_seen": "2026-10-13",
     "last_seen": "2026-11-30"
-  },
-  {
-    "source_domain": "immobilier-capsud.com",
-    "target_domain": "service-public.gouv.fr",
-    "links_count": 13,
-    "articles_count": 10,
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-27"
   },
   {
     "source_domain": "creaxia63.fr",
@@ -1974,14 +1998,6 @@
     "articles_count": 12,
     "first_seen": "2026-07-30",
     "last_seen": "2026-08-08"
-  },
-  {
-    "source_domain": "atlasimmobilier.com",
-    "target_domain": "oc.gov.ma",
-    "links_count": 12,
-    "articles_count": 4,
-    "first_seen": "2026-08-18",
-    "last_seen": "2026-12-26"
   },
   {
     "source_domain": "gm-immobilier.eu",
@@ -2214,6 +2230,14 @@
     "articles_count": 3,
     "first_seen": "2026-10-31",
     "last_seen": "2026-11-04"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "tsn.ca",
+    "links_count": 11,
+    "articles_count": 11,
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "monimmeuble.com",
@@ -2456,14 +2480,6 @@
     "last_seen": "2026-12-03"
   },
   {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "tsn.ca",
-    "links_count": 10,
-    "articles_count": 10,
-    "first_seen": "2026-12-03",
-    "last_seen": "2026-12-23"
-  },
-  {
     "source_domain": "bien-vivre-dans-sa-maison.com",
     "target_domain": "lamaisonsaintgobain.fr",
     "links_count": 10,
@@ -2662,6 +2678,14 @@
     "articles_count": 8,
     "first_seen": "2026-11-01",
     "last_seen": "2026-12-20"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "wp.pl",
+    "links_count": 9,
+    "articles_count": 8,
+    "first_seen": "2026-11-11",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "les-hameaux-du-bois.fr",
@@ -2920,20 +2944,20 @@
     "last_seen": "2026-12-02"
   },
   {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "canada.ca",
+    "links_count": 8,
+    "articles_count": 8,
+    "first_seen": "2026-11-06",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "diag-immo-h2a.fr",
     "target_domain": "claude.ai",
     "links_count": 8,
     "articles_count": 1,
     "first_seen": "2026-11-10",
     "last_seen": "2026-11-10"
-  },
-  {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "wp.pl",
-    "links_count": 8,
-    "articles_count": 7,
-    "first_seen": "2026-11-11",
-    "last_seen": "2026-12-19"
   },
   {
     "source_domain": "les-hameaux-du-bois.fr",
@@ -2944,12 +2968,28 @@
     "last_seen": "2026-12-19"
   },
   {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "bild.de",
+    "links_count": 8,
+    "articles_count": 8,
+    "first_seen": "2026-11-17",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "hack-academy.fr",
     "target_domain": "banque-france.fr",
     "links_count": 8,
     "articles_count": 8,
     "first_seen": "2026-11-18",
     "last_seen": "2026-11-18"
+  },
+  {
+    "source_domain": "journal-habitat.com",
+    "target_domain": "cloudinary.com",
+    "links_count": 8,
+    "articles_count": 5,
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "atlasimmobilier.com",
@@ -2968,20 +3008,20 @@
     "last_seen": "2026-12-22"
   },
   {
-    "source_domain": "parcsdecatalunya.net",
-    "target_domain": "stripe.com",
+    "source_domain": "atlasimmobilier.com",
+    "target_domain": "mtaess.gov.ma",
     "links_count": 8,
-    "articles_count": 1,
+    "articles_count": 4,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-26"
+    "last_seen": "2026-12-28"
   },
   {
-    "source_domain": "miui-france.org",
+    "source_domain": "r-diffusion.org",
     "target_domain": "stripe.com",
     "links_count": 8,
     "articles_count": 1,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27"
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "ad-immo.fr",
@@ -3361,18 +3401,18 @@
   },
   {
     "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "co.nl",
+    "links_count": 7,
+    "articles_count": 7,
+    "first_seen": "2026-11-01",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "flashscore.com",
     "links_count": 7,
     "articles_count": 7,
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-25"
-  },
-  {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "canada.ca",
-    "links_count": 7,
-    "articles_count": 7,
-    "first_seen": "2026-11-06",
     "last_seen": "2026-12-25"
   },
   {
@@ -3390,14 +3430,6 @@
     "articles_count": 6,
     "first_seen": "2026-11-13",
     "last_seen": "2026-12-11"
-  },
-  {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "bild.de",
-    "links_count": 7,
-    "articles_count": 7,
-    "first_seen": "2026-11-17",
-    "last_seen": "2026-12-22"
   },
   {
     "source_domain": "hack-academy.fr",
@@ -3454,14 +3486,6 @@
     "articles_count": 1,
     "first_seen": "2026-11-27",
     "last_seen": "2026-11-27"
-  },
-  {
-    "source_domain": "journal-habitat.com",
-    "target_domain": "cloudinary.com",
-    "links_count": 7,
-    "articles_count": 4,
-    "first_seen": "2026-11-27",
-    "last_seen": "2026-12-16"
   },
   {
     "source_domain": "formera.fr",
@@ -4104,14 +4128,6 @@
     "last_seen": "2026-12-09"
   },
   {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "co.nl",
-    "links_count": 6,
-    "articles_count": 6,
-    "first_seen": "2026-11-01",
-    "last_seen": "2026-12-24"
-  },
-  {
     "source_domain": "co-proprietaire.fr",
     "target_domain": "senat.fr",
     "links_count": 6,
@@ -4238,6 +4254,14 @@
     "articles_count": 2,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-07"
+  },
+  {
+    "source_domain": "lamaisondechloe.fr",
+    "target_domain": "wikipedia.org",
+    "links_count": 6,
+    "articles_count": 6,
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "asm-immobilier.fr",
@@ -4488,6 +4512,14 @@
     "last_seen": "2026-12-16"
   },
   {
+    "source_domain": "monimmeuble.com",
+    "target_domain": "ffbatiment.fr",
+    "links_count": 5,
+    "articles_count": 4,
+    "first_seen": "2026-06-22",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "espritsudest.com",
     "target_domain": "grenoble-tourisme.com",
     "links_count": 5,
@@ -4592,6 +4624,14 @@
     "last_seen": "2026-10-12"
   },
   {
+    "source_domain": "blogue-immobilier.com",
+    "target_domain": "legifrance.gouv.fr",
+    "links_count": 5,
+    "articles_count": 3,
+    "first_seen": "2026-07-19",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "senseyimmo.fr",
     "target_domain": "inrae.fr",
     "links_count": 5,
@@ -4654,6 +4694,14 @@
     "articles_count": 4,
     "first_seen": "2026-08-04",
     "last_seen": "2026-10-29"
+  },
+  {
+    "source_domain": "monimmeuble.com",
+    "target_domain": "anah.gouv.fr",
+    "links_count": 5,
+    "articles_count": 5,
+    "first_seen": "2026-08-05",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "miui-france.org",
@@ -5152,20 +5200,20 @@
     "last_seen": "2026-12-22"
   },
   {
+    "source_domain": "monimmeuble.com",
+    "target_domain": "vie-publique.fr",
+    "links_count": 5,
+    "articles_count": 3,
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "belnap.fr",
     "target_domain": "dubruitdanslacuisine.fr",
     "links_count": 5,
     "articles_count": 1,
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08"
-  },
-  {
-    "source_domain": "lamaisondechloe.fr",
-    "target_domain": "wikipedia.org",
-    "links_count": 5,
-    "articles_count": 5,
-    "first_seen": "2026-12-11",
-    "last_seen": "2026-12-26"
   },
   {
     "source_domain": "monimmeuble.com",
@@ -5190,6 +5238,14 @@
     "articles_count": 3,
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12"
+  },
+  {
+    "source_domain": "journal-habitat.com",
+    "target_domain": "anjou-connectique.com",
+    "links_count": 5,
+    "articles_count": 4,
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "b2btoday.com",
@@ -5824,14 +5880,6 @@
     "last_seen": "2026-08-21"
   },
   {
-    "source_domain": "blogue-immobilier.com",
-    "target_domain": "legifrance.gouv.fr",
-    "links_count": 4,
-    "articles_count": 2,
-    "first_seen": "2026-07-19",
-    "last_seen": "2026-11-19"
-  },
-  {
     "source_domain": "monimmeuble.com",
     "target_domain": "bricks.co",
     "links_count": 4,
@@ -5974,14 +6022,6 @@
     "articles_count": 2,
     "first_seen": "2026-08-03",
     "last_seen": "2026-08-05"
-  },
-  {
-    "source_domain": "monimmeuble.com",
-    "target_domain": "anah.gouv.fr",
-    "links_count": 4,
-    "articles_count": 4,
-    "first_seen": "2026-08-05",
-    "last_seen": "2026-12-19"
   },
   {
     "source_domain": "co-proprietaire.fr",
@@ -6497,6 +6537,14 @@
   },
   {
     "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "tvn24.pl",
+    "links_count": 4,
+    "articles_count": 3,
+    "first_seen": "2026-10-30",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "corriere.it",
     "links_count": 4,
     "articles_count": 4,
@@ -6800,14 +6848,6 @@
     "last_seen": "2026-12-12"
   },
   {
-    "source_domain": "monimmeuble.com",
-    "target_domain": "vie-publique.fr",
-    "links_count": 4,
-    "articles_count": 2,
-    "first_seen": "2026-11-27",
-    "last_seen": "2026-12-23"
-  },
-  {
     "source_domain": "renovbox.com",
     "target_domain": "ineris.fr",
     "links_count": 4,
@@ -6896,6 +6936,14 @@
     "last_seen": "2026-12-22"
   },
   {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "cointelegraph.com",
+    "links_count": 4,
+    "articles_count": 4,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "aude-location.fr",
     "target_domain": "usinenouvelle.com",
     "links_count": 4,
@@ -6942,14 +6990,6 @@
     "articles_count": 1,
     "first_seen": "2026-12-22",
     "last_seen": "2026-12-22"
-  },
-  {
-    "source_domain": "atlasimmobilier.com",
-    "target_domain": "mtaess.gov.ma",
-    "links_count": 4,
-    "articles_count": 2,
-    "first_seen": "2026-12-26",
-    "last_seen": "2026-12-26"
   },
   {
     "source_domain": "cannes-actus.com",
@@ -7224,6 +7264,14 @@
     "last_seen": "2026-09-03"
   },
   {
+    "source_domain": "decodambiance.com",
+    "target_domain": "ademe.fr",
+    "links_count": 3,
+    "articles_count": 3,
+    "first_seen": "2026-06-01",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "blogue-immobilier.com",
     "target_domain": "larochelleestimation.fr",
     "links_count": 3,
@@ -7414,6 +7462,14 @@
     "articles_count": 3,
     "first_seen": "2026-06-09",
     "last_seen": "2026-10-19"
+  },
+  {
+    "source_domain": "maison-monde.com",
+    "target_domain": "economie.gouv.fr",
+    "links_count": 3,
+    "articles_count": 3,
+    "first_seen": "2026-06-10",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "marton.fr",
@@ -7656,6 +7712,14 @@
     "last_seen": "2026-11-12"
   },
   {
+    "source_domain": "lybox.fr",
+    "target_domain": "georisques.gouv.fr",
+    "links_count": 3,
+    "articles_count": 3,
+    "first_seen": "2026-06-18",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "personacourtage.fr",
     "target_domain": "qonto.com",
     "links_count": 3,
@@ -7758,14 +7822,6 @@
     "articles_count": 1,
     "first_seen": "2026-06-21",
     "last_seen": "2026-06-21"
-  },
-  {
-    "source_domain": "monimmeuble.com",
-    "target_domain": "ffbatiment.fr",
-    "links_count": 3,
-    "articles_count": 3,
-    "first_seen": "2026-06-22",
-    "last_seen": "2026-11-25"
   },
   {
     "source_domain": "nextnews.fr",
@@ -8358,6 +8414,14 @@
     "articles_count": 3,
     "first_seen": "2026-07-08",
     "last_seen": "2026-09-10"
+  },
+  {
+    "source_domain": "monimmeuble.com",
+    "target_domain": "nestenn.com",
+    "links_count": 3,
+    "articles_count": 3,
+    "first_seen": "2026-07-09",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "monimmeuble.com",
@@ -9776,6 +9840,14 @@
     "last_seen": "2026-10-20"
   },
   {
+    "source_domain": "lybox.fr",
+    "target_domain": "impots.gouv.fr",
+    "links_count": 3,
+    "articles_count": 3,
+    "first_seen": "2026-10-21",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "ambitionlogement.org",
     "target_domain": "insectes.org",
     "links_count": 3,
@@ -10006,14 +10078,6 @@
     "articles_count": 3,
     "first_seen": "2026-10-30",
     "last_seen": "2026-12-24"
-  },
-  {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "tvn24.pl",
-    "links_count": 3,
-    "articles_count": 2,
-    "first_seen": "2026-10-30",
-    "last_seen": "2026-12-11"
   },
   {
     "source_domain": "les-hameaux-du-bois.fr",
@@ -10784,14 +10848,6 @@
     "last_seen": "2026-12-22"
   },
   {
-    "source_domain": "journal-habitat.com",
-    "target_domain": "anjou-connectique.com",
-    "links_count": 3,
-    "articles_count": 3,
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-26"
-  },
-  {
     "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "hardware.fr",
     "links_count": 3,
@@ -10854,6 +10910,14 @@
     "articles_count": 1,
     "first_seen": "2026-12-17",
     "last_seen": "2026-12-17"
+  },
+  {
+    "source_domain": "conseils-immobiliers.fr",
+    "target_domain": "service-public.gouv.fr",
+    "links_count": 3,
+    "articles_count": 2,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "bien-vivre-dans-sa-maison.com",
@@ -11776,14 +11840,6 @@
     "last_seen": "2026-07-06"
   },
   {
-    "source_domain": "decodambiance.com",
-    "target_domain": "ademe.fr",
-    "links_count": 2,
-    "articles_count": 2,
-    "first_seen": "2026-06-01",
-    "last_seen": "2026-11-09"
-  },
-  {
     "source_domain": "fgme.fr",
     "target_domain": "balneo-eca.fr",
     "links_count": 2,
@@ -12398,14 +12454,6 @@
     "articles_count": 2,
     "first_seen": "2026-06-09",
     "last_seen": "2026-06-24"
-  },
-  {
-    "source_domain": "maison-monde.com",
-    "target_domain": "economie.gouv.fr",
-    "links_count": 2,
-    "articles_count": 2,
-    "first_seen": "2026-06-10",
-    "last_seen": "2026-12-03"
   },
   {
     "source_domain": "3ehabitat.fr",
@@ -13136,14 +13184,6 @@
     "last_seen": "2026-06-17"
   },
   {
-    "source_domain": "lybox.fr",
-    "target_domain": "georisques.gouv.fr",
-    "links_count": 2,
-    "articles_count": 2,
-    "first_seen": "2026-06-18",
-    "last_seen": "2026-08-08"
-  },
-  {
     "source_domain": "mag-investir.com",
     "target_domain": "passeportsante.net",
     "links_count": 2,
@@ -13294,6 +13334,14 @@
     "articles_count": 1,
     "first_seen": "2026-06-20",
     "last_seen": "2026-06-20"
+  },
+  {
+    "source_domain": "metiersdart-artisanat.com",
+    "target_domain": "tabpiscines.fr",
+    "links_count": 2,
+    "articles_count": 2,
+    "first_seen": "2026-06-20",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "mecaza.fr",
@@ -15246,14 +15294,6 @@
     "articles_count": 2,
     "first_seen": "2026-07-08",
     "last_seen": "2026-07-08"
-  },
-  {
-    "source_domain": "monimmeuble.com",
-    "target_domain": "nestenn.com",
-    "links_count": 2,
-    "articles_count": 2,
-    "first_seen": "2026-07-09",
-    "last_seen": "2026-09-08"
   },
   {
     "source_domain": "lamaisondechloe.fr",
@@ -20697,6 +20737,14 @@
   },
   {
     "source_domain": "france-initiative.fr",
+    "target_domain": "conseil-etat.fr",
+    "links_count": 2,
+    "articles_count": 2,
+    "first_seen": "2026-10-13",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "france-initiative.fr",
     "target_domain": "union-syndicale-magistrats.org",
     "links_count": 2,
     "articles_count": 2,
@@ -21046,14 +21094,6 @@
     "articles_count": 2,
     "first_seen": "2026-10-21",
     "last_seen": "2026-11-30"
-  },
-  {
-    "source_domain": "lybox.fr",
-    "target_domain": "impots.gouv.fr",
-    "links_count": 2,
-    "articles_count": 2,
-    "first_seen": "2026-10-21",
-    "last_seen": "2026-12-03"
   },
   {
     "source_domain": "renovbox.com",
@@ -22928,6 +22968,14 @@
     "last_seen": "2026-11-21"
   },
   {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "swissinfo.ch",
+    "links_count": 2,
+    "articles_count": 2,
+    "first_seen": "2026-11-21",
+    "last_seen": "2026-12-28"
+  },
+  {
     "source_domain": "hotim.fr",
     "target_domain": "core-environnement.fr",
     "links_count": 2,
@@ -23905,6 +23953,14 @@
   },
   {
     "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "bruzz.be",
+    "links_count": 2,
+    "articles_count": 2,
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "futura-sciences.com",
     "links_count": 2,
     "articles_count": 2,
@@ -24368,14 +24424,6 @@
     "last_seen": "2026-12-19"
   },
   {
-    "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "cointelegraph.com",
-    "links_count": 2,
-    "articles_count": 2,
-    "first_seen": "2026-12-19",
-    "last_seen": "2026-12-22"
-  },
-  {
     "source_domain": "ccregionfrevent.fr",
     "target_domain": "flakehal.fr",
     "links_count": 2,
@@ -24470,6 +24518,14 @@
     "articles_count": 1,
     "first_seen": "2026-12-21",
     "last_seen": "2026-12-21"
+  },
+  {
+    "source_domain": "versaillesconstruction.com",
+    "target_domain": "impots.gouv.fr",
+    "links_count": 2,
+    "articles_count": 2,
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "archilibre.org",
@@ -24870,6 +24926,70 @@
     "articles_count": 1,
     "first_seen": "2026-12-27",
     "last_seen": "2026-12-27"
+  },
+  {
+    "source_domain": "lybox.fr",
+    "target_domain": "investir-dans-la-pierre.com",
+    "links_count": 2,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "lybox.fr",
+    "target_domain": "adjudications.paris",
+    "links_count": 2,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "lybox.fr",
+    "target_domain": "2apconseils.fr",
+    "links_count": 2,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "fgme.fr",
+    "target_domain": "afropari.com",
+    "links_count": 2,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "abracadabar.fr",
+    "target_domain": "web-geek-high-tech.fr",
+    "links_count": 2,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "first-immobilier.fr",
+    "target_domain": "pretto.fr",
+    "links_count": 2,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "fcmerchtem2000.be",
+    "target_domain": "assurances-toledano.fr",
+    "links_count": 2,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "icadem.net",
+    "target_domain": "lavilleimprimerie.fr",
+    "links_count": 2,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
   },
   {
     "source_domain": "logetoi.fr",
@@ -48754,14 +48874,6 @@
   {
     "source_domain": "lebarbuedanvers.fr",
     "target_domain": "commentlouerplus.fr",
-    "links_count": 1,
-    "articles_count": 1,
-    "first_seen": "2026-06-20",
-    "last_seen": "2026-06-20"
-  },
-  {
-    "source_domain": "metiersdart-artisanat.com",
-    "target_domain": "tabpiscines.fr",
     "links_count": 1,
     "articles_count": 1,
     "first_seen": "2026-06-20",
@@ -113913,14 +114025,6 @@
   },
   {
     "source_domain": "france-initiative.fr",
-    "target_domain": "conseil-etat.fr",
-    "links_count": 1,
-    "articles_count": 1,
-    "first_seen": "2026-10-13",
-    "last_seen": "2026-10-13"
-  },
-  {
-    "source_domain": "france-initiative.fr",
     "target_domain": "aphp.fr",
     "links_count": 1,
     "articles_count": 1,
@@ -140129,14 +140233,6 @@
   },
   {
     "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "swissinfo.ch",
-    "links_count": 1,
-    "articles_count": 1,
-    "first_seen": "2026-11-21",
-    "last_seen": "2026-11-21"
-  },
-  {
-    "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "wincleoscasino.com",
     "links_count": 1,
     "articles_count": 1,
@@ -155849,14 +155945,6 @@
   },
   {
     "source_domain": "les-hameaux-du-bois.fr",
-    "target_domain": "bruzz.be",
-    "links_count": 1,
-    "articles_count": 1,
-    "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13"
-  },
-  {
-    "source_domain": "les-hameaux-du-bois.fr",
     "target_domain": "heatscasino.eu",
     "links_count": 1,
     "articles_count": 1,
@@ -160440,14 +160528,6 @@
     "last_seen": "2026-12-20"
   },
   {
-    "source_domain": "conseils-immobiliers.fr",
-    "target_domain": "service-public.gouv.fr",
-    "links_count": 1,
-    "articles_count": 1,
-    "first_seen": "2026-12-20",
-    "last_seen": "2026-12-20"
-  },
-  {
     "source_domain": "echangeimmo.com",
     "target_domain": "revenupierre.com",
     "links_count": 1,
@@ -161802,14 +161882,6 @@
   {
     "source_domain": "habitat-gourmand.fr",
     "target_domain": "radarchampi.fr",
-    "links_count": 1,
-    "articles_count": 1,
-    "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21"
-  },
-  {
-    "source_domain": "versaillesconstruction.com",
-    "target_domain": "impots.gouv.fr",
     "links_count": 1,
     "articles_count": 1,
     "first_seen": "2026-12-21",
@@ -165382,5 +165454,853 @@
     "articles_count": 1,
     "first_seen": "2026-12-27",
     "last_seen": "2026-12-27"
+  },
+  {
+    "source_domain": "monimmeuble.com",
+    "target_domain": "maif.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "monimmeuble.com",
+    "target_domain": "marche-public.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "monimmeuble.com",
+    "target_domain": "weka.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "monimmeuble.com",
+    "target_domain": "publicsenat.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "maison-monde.com",
+    "target_domain": "creditop-conseil.be",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "maison-monde.com",
+    "target_domain": "pestaly.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "lybox.fr",
+    "target_domain": "ademe.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "lybox.fr",
+    "target_domain": "notaires.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "lybox.fr",
+    "target_domain": "anil.org",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "lybox.fr",
+    "target_domain": "amf-france.org",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "lybox.fr",
+    "target_domain": "etalab.gouv.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "lybox.fr",
+    "target_domain": "observatoires-des-loyers.org",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "expertpublic.fr",
+    "target_domain": "leocare.eu",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "blog-notes-finances.com",
+    "target_domain": "meilleurtaux.be",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "blog-notes-finances.com",
+    "target_domain": "creditop-conseil.be",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "blog-notes-finances.com",
+    "target_domain": "service-public.gouv.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "decodambiance.com",
+    "target_domain": "laredoute.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "decodambiance.com",
+    "target_domain": "service-public.gouv.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "susan-petrof.org",
+    "target_domain": "musculation.guide",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "susan-petrof.org",
+    "target_domain": "comparateur.express",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "susan-petrof.org",
+    "target_domain": "natiwhey.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "just-business.fr",
+    "target_domain": "svp.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "archilibre.org",
+    "target_domain": "technikelec.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "renovbox.com",
+    "target_domain": "artisanlefevre.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "renovbox.com",
+    "target_domain": "expert-compagnon-toiture.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "homedome.fr",
+    "target_domain": "terredezellige.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "3ehabitat.fr",
+    "target_domain": "renoveko.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "spy-immo.fr",
+    "target_domain": "dbofrance.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "parcsdecatalunya.net",
+    "target_domain": "coco-papaya.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "parcsdecatalunya.net",
+    "target_domain": "bohemehome.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "parcsdecatalunya.net",
+    "target_domain": "decoration-boheme.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "abracadabar.fr",
+    "target_domain": "maisonmengelle.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "interactifimmo.com",
+    "target_domain": "creditop-conseil.be",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "interactifimmo.com",
+    "target_domain": "universalis.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "cap-btp.com",
+    "target_domain": "dalkiafroidsolutions.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "cap-btp.com",
+    "target_domain": "sanergrid.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "cap-btp.com",
+    "target_domain": "reparation-volet-roulant-paris.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "legal-immobilier.fr",
+    "target_domain": "gide-realestate.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "legal-immobilier.fr",
+    "target_domain": "meurdra-avocat.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "isolation-thermique.org",
+    "target_domain": "modyf.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "isolation-thermique.org",
+    "target_domain": "inrs.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "conseils-immobiliers.fr",
+    "target_domain": "anil.org",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "conseils-immobiliers.fr",
+    "target_domain": "sibforms.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "foncier.net",
+    "target_domain": "boursedescredits.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "ekobo.org",
+    "target_domain": "renov-studio.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "ekobo.org",
+    "target_domain": "les-porteurs-parisiens.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "monbloghabitat.com",
+    "target_domain": "lecoindulmnp.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "domeus-constructions.fr",
+    "target_domain": "boursedescredits.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "micado-france.fr",
+    "target_domain": "boursin-agencement.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "micado-france.fr",
+    "target_domain": "service-public.gouv.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "lt-immobilier.fr",
+    "target_domain": "vidhome.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "ambitionlogement.org",
+    "target_domain": "pompeachaleurcollective.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "monhabitoo.fr",
+    "target_domain": "urbil.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "monhabitoo.fr",
+    "target_domain": "service-public.gouv.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "jamelioremamaison.fr",
+    "target_domain": "tydrone.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "diag-immo-h2a.fr",
+    "target_domain": "menuiserie-2000-amboise.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "immobiliersetois.com",
+    "target_domain": "johann-terrassement.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "maisonrangee.com",
+    "target_domain": "groupe-legrand.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "maisonrangee.com",
+    "target_domain": "parentultime.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "location-maison-mers.fr",
+    "target_domain": "casa-fuseta.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "casino-5gringos.net",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "casinoslimking.org",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "britsinos-casino.co.uk",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "casino-euro-fi.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "luckygemapp.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "slotmonster.casino",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "vrt.be",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "crownpokies.eu",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "kryptoszene.de",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "casino-dudespin.bet",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "lexscasinos.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "xlimboo.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "gangstasinocasinoo.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "queensu.ca",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "hypecasino-fi.fi",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "jackburst-casino.fi",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "lussuriocasinoo.fi",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "dripcasino-hu.eu",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "casino-piperspin.fi",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "wild-robin.ch",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "lataamocasinoo.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "lysti-casino.org",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "beep-beep-casino.eu",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "casinospinfin.fi",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "vikingsluck.de",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "yukongoldcasinofi.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "les-hameaux-du-bois.fr",
+    "target_domain": "nevadakasyno.pl",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "asm-immobilier.fr",
+    "target_domain": "insee.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "immoflex.fr",
+    "target_domain": "cautioneo.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "assurancesetplacements.fr",
+    "target_domain": "reseau-finance.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "famille-econome.com",
+    "target_domain": "boursedescredits.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "renovimmopro.fr",
+    "target_domain": "procivis.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "raffinement-et-habitat.fr",
+    "target_domain": "kermarrec-promotion.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "raffinement-et-habitat.fr",
+    "target_domain": "service-public.gouv.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "montcusel.net",
+    "target_domain": "cherdeuches19.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "itsufrance.fr",
+    "target_domain": "compagnie-co.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "itsufrance.fr",
+    "target_domain": "europa.eu",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "itsufrance.fr",
+    "target_domain": "tourisme-en-aubrac.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "bb408.org",
+    "target_domain": "cnil.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "investissement-locatif.org",
+    "target_domain": "scpi-cashback.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "levallois-habitat.fr",
+    "target_domain": "allianz.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "levallois-habitat.fr",
+    "target_domain": "immopedia.fr",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "habitat-gourmand.fr",
+    "target_domain": "annexx.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "destindenfer.com",
+    "target_domain": "exacomaudit.com",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "destindenfer.com",
+    "target_domain": "ifac.org",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
+  },
+  {
+    "source_domain": "destindenfer.com",
+    "target_domain": "cmf.tn",
+    "links_count": 1,
+    "articles_count": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28"
   }
 ]
